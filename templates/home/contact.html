@@ -465,8 +465,7 @@
     <!-- BOTTOM MAP -->
     {% if settings_obj.google_map %}
     <div class="cnt-map-box">
-      <iframe src="{{ settings_obj.google_map }}"  allowfullscreen=""  loading="lazy">
-      </iframe>
+      {{ settings_obj.google_map|safe}}
     </div>
     {% endif %}
 
