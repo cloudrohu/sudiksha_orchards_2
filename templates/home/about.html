@@ -3,7 +3,7 @@
 
 {% block content %}
 
-<section id="about-hero" class="bg-[#faf9f7] pt-24 sm:pt-28 lg:pt-30 pb-10 sm:pb-12">  
+<section id="about-hero" class="bg-[#f4f9f5] pt-24 sm:pt-28 lg:pt-30 pb-10 sm:pb-12">
 
     <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
 
@@ -29,11 +29,11 @@
 
 
                 <!-- Label -->
-                <div class="mt-5 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#faf4eb] border border-[#eadbc8]">
+                <div class="mt-5 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#eef7f0] border border-[#cfe6d6]">
 
-                    <span class="w-1.5 h-1.5 rounded-full bg-[#a27a4d]"></span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#2f7d4f]"></span>
 
-                    <span class="text-[9px] sm:text-[10px] font-semibold tracking-[0.16em] uppercase text-[#8f693f]">
+                    <span class="text-[9px] sm:text-[10px] font-semibold tracking-[0.16em] uppercase text-[#1f5c39]">
                         About Us
                     </span>
 
@@ -43,12 +43,12 @@
                 <!-- Heading -->
                 <h1 class="mt-4 text-3xl sm:text-4xl lg:text-5xl xl:text-[56px] font-semibold tracking-[-0.03em] text-neutral-900 leading-[1.05]">
 
-                {{about_obj.hero_title}}
+                    {{about_obj.hero_title}}
 
                     <br>
 
-                    <span class="text-[#a27a4d]">
-                      {{about_obj.hero_highlight}}
+                    <span class="text-[#2f7d4f]">
+                        {{about_obj.hero_highlight}}
                     </span>
 
                 </h1>
@@ -57,7 +57,7 @@
                 <!-- Description -->
                 <p class="mt-4 text-xs sm:text-sm lg:text-base leading-6 lg:leading-7 text-neutral-500 max-w-lg">
 
-                      {{about_obj.hero_description|safe}}
+                    {{about_obj.hero_description|safe}}
 
                 </p>
 
@@ -65,7 +65,7 @@
                 <!-- CTA -->
                 <div class="mt-6">
 
-                    <a href="#about" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-neutral-900 text-white text-xs sm:text-sm font-semibold hover:bg-[#a27a4d] transition-all duration-300">
+                    <a href="#about-project" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-neutral-900 text-white text-xs sm:text-sm font-semibold hover:bg-[#2f7d4f] transition-all duration-300">
 
                         Discover Our Story
 
@@ -85,7 +85,7 @@
                     <div>
 
                         <p class="text-xl sm:text-2xl font-semibold text-neutral-900">
-                           {{about_obj.years_of_experience}}
+                            {{about_obj.years_of_experience}}
                         </p>
 
                         <p class="mt-0.5 text-[9px] sm:text-[10px] text-neutral-400 uppercase tracking-wider">
@@ -101,7 +101,7 @@
                     <div>
 
                         <p class="text-xl sm:text-2xl font-semibold text-neutral-900">
-                           {{about_obj.happy_families}}
+                            {{about_obj.happy_families}}
                         </p>
 
                         <p class="mt-0.5 text-[9px] sm:text-[10px] text-neutral-400 uppercase tracking-wider">
@@ -125,10 +125,8 @@
 
                 </div>
 
-
-
                 <!-- Decorative Circle -->
-                <div class="absolute -top-4 -right-4 w-16 h-16 rounded-full border border-[#a27a4d]/15 pointer-events-none"></div>
+                <div class="absolute -top-4 -right-4 w-16 h-16 rounded-full border border-[#2f7d4f]/15 pointer-events-none"></div>
 
             </div>
 
@@ -137,6 +135,7 @@
     </div>
 
 </section>
+
 
 <section id="about-project" class="bg-white py-12 sm:py-14 lg:py-16 mt-15">
 
@@ -147,12 +146,11 @@
             <!-- Image -->
             <div class="relative">
 
-                <div class="relative overflow-hidden rounded-[24px] sm:rounded-[28px] aspect-[4/3] bg-[#faf9f7] border border-neutral-200">
+                <div class="relative overflow-hidden rounded-[24px] sm:rounded-[28px] aspect-[4/3] bg-[#f4f9f5] border border-neutral-200">
 
-                    <img src="{{about_obj.right_image2.url}}" alt="{{settings_obj.site_name}}" class="w-full h-full object-cover" >
+                    <img src="{{about_obj.right_image2.url}}" alt="{{settings_obj.site_name}}" class="w-full h-full object-cover">
 
                 </div>
-
 
             </div>
 
@@ -161,12 +159,12 @@
             <div>
 
                 <!-- Label -->
-                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#faf4eb] border border-[#eadbc8]">
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#eef7f0] border border-[#cfe6d6]">
 
-                    <span class="w-1.5 h-1.5 rounded-full bg-[#a27a4d]"></span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#2f7d4f]"></span>
 
-                    <span class="text-[9px] sm:text-[10px] font-semibold tracking-[0.16em] uppercase text-[#8f693f]">
-                       {{about_obj.title}}
+                    <span class="text-[9px] sm:text-[10px] font-semibold tracking-[0.16em] uppercase text-[#1f5c39]">
+                        {{about_obj.title}}
                     </span>
 
                 </span>
@@ -174,31 +172,26 @@
 
                 <!-- Heading -->
                 <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-neutral-900 leading-[1.05]">
-
                     {{about_obj.subtitle}}
-
-
                 </h2>
 
 
-
                 <!-- Divider -->
-                <div class="mt-6 w-12 h-px bg-[#a27a4d]"></div>
+                <div class="mt-6 w-12 h-px bg-[#2f7d4f]"></div>
 
 
                 <!-- Description -->
                 <div class="mt-6 space-y-4">
 
-                    <p class="text-sm sm:text-base leading-7 text-neutral-600">
-                       {{about_obj.content|safe}}
-                    </p>
+                    <div class="text-sm sm:text-base leading-7 text-neutral-600">
+                        {{about_obj.content|safe}}
+                    </div>
 
-                    <p class="text-sm sm:text-base leading-7 text-neutral-600">
+                    <div class="text-sm sm:text-base leading-7 text-neutral-600">
                         {{about_obj.read_legacy|safe}}
-                    </p>
+                    </div>
 
                 </div>
-
 
             </div>
 
@@ -208,18 +201,19 @@
 
 </section>
 
-  <section id="mission-vision" class="bg-[#faf9f7] py-12 sm:py-14 lg:py-16">
+
+<section id="mission-vision" class="bg-[#f4f9f5] py-12 sm:py-14 lg:py-16">
 
     <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Heading -->
         <div class="max-w-2xl">
 
-            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-[#eadbc8]">
+            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-[#cfe6d6]">
 
-                <span class="w-1.5 h-1.5 rounded-full bg-[#a27a4d]"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-[#2f7d4f]"></span>
 
-                <span class="text-[9px] sm:text-[10px] font-semibold tracking-[0.16em] uppercase text-[#8f693f]">
+                <span class="text-[9px] sm:text-[10px] font-semibold tracking-[0.16em] uppercase text-[#1f5c39]">
                     Our Purpose
                 </span>
 
@@ -227,7 +221,7 @@
 
             <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-neutral-900 leading-tight">
                 Driven By Vision.
-                <span class="text-[#a27a4d]">
+                <span class="text-[#2f7d4f]">
                     Guided By Purpose.
                 </span>
             </h2>
@@ -243,9 +237,8 @@
         <!-- Cards -->
         <div class="mt-8 grid md:grid-cols-2 gap-5 lg:gap-6">
 
-
             <!-- Mission -->
-            <div class="group relative overflow-hidden rounded-[24px] bg-white border border-neutral-200 p-6 sm:p-8 hover:border-[#d8c1a3] hover:shadow-[0_15px_40px_rgba(0,0,0,0.05)] transition-all duration-300">
+            <div class="group relative overflow-hidden rounded-[24px] bg-white border border-neutral-200 p-6 sm:p-8 hover:border-[#a9d3b8] hover:shadow-[0_15px_40px_rgba(0,0,0,0.05)] transition-all duration-300">
 
                 <!-- Number -->
                 <span class="absolute top-5 right-6 text-5xl sm:text-6xl font-semibold text-neutral-100 select-none">
@@ -254,9 +247,9 @@
 
 
                 <!-- Icon -->
-                <div class="relative flex items-center justify-center w-12 h-12 rounded-xl bg-[#faf4eb] border border-[#eadbc8]">
+                <div class="relative flex items-center justify-center w-12 h-12 rounded-xl bg-[#eef7f0] border border-[#cfe6d6]">
 
-                    <svg  class="w-5 h-5 text-[#a27a4d]"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.7">
+                    <svg class="w-5 h-5 text-[#2f7d4f]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
                         <path d="M3 11.5 12 4l9 7.5"/>
                         <path d="M5.5 10.5V20h13v-9.5"/>
                         <path d="M9 20v-5h6v5"/>
@@ -265,19 +258,19 @@
                 </div>
 
 
-                <p class="relative mt-6 text-[10px] font-semibold tracking-[0.18em] uppercase text-[#a27a4d]">
+                <p class="relative mt-6 text-[10px] font-semibold tracking-[0.18em] uppercase text-[#2f7d4f]">
                     Our Mission
                 </p>
 
 
                 <h3 class="relative mt-2 text-xl sm:text-2xl font-semibold text-neutral-900">
-                    {{about_obj.mission_title}} 
+                    {{about_obj.mission_title}}
                 </h3>
 
 
-                <p class="relative mt-4 text-sm leading-6 text-neutral-500 max-w-xl">
-                        {{about_obj.mission_content|safe}} 
-                </p>
+                <div class="relative mt-4 text-sm leading-6 text-neutral-500 max-w-xl">
+                    {{about_obj.mission_content|safe}}
+                </div>
 
 
                 <!-- Bottom Line -->
@@ -285,7 +278,7 @@
 
                     <div class="flex items-center gap-2">
 
-                        <span class="w-5 h-px bg-[#a27a4d]"></span>
+                        <span class="w-5 h-px bg-[#2f7d4f]"></span>
 
                         <span class="text-[10px] text-neutral-400">
                             Quality · Trust · Commitment
@@ -299,7 +292,7 @@
 
 
             <!-- Vision -->
-            <div class="group relative overflow-hidden rounded-[24px] bg-neutral-900 p-6 sm:p-8 hover:shadow-[0_15px_40px_rgba(0,0,0,0.12)] transition-all duration-300">
+            <div class="group relative overflow-hidden rounded-[24px] bg-[#12301f] p-6 sm:p-8 hover:shadow-[0_15px_40px_rgba(0,0,0,0.12)] transition-all duration-300">
 
                 <!-- Number -->
                 <span class="absolute top-5 right-6 text-5xl sm:text-6xl font-semibold text-white/[0.05] select-none">
@@ -310,7 +303,7 @@
                 <!-- Icon -->
                 <div class="relative flex items-center justify-center w-12 h-12 rounded-xl bg-white/10 border border-white/10">
 
-                    <svg class="w-5 h-5 text-[#c5a47b]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <svg class="w-5 h-5 text-[#7cc596]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
                         <circle cx="12" cy="12" r="8"/>
                         <circle cx="12" cy="12" r="3"/>
                         <path d="M12 4V2"/>
@@ -322,20 +315,19 @@
                 </div>
 
 
-                <p class="relative mt-6 text-[10px] font-semibold tracking-[0.18em] uppercase text-[#c5a47b]">
+                <p class="relative mt-6 text-[10px] font-semibold tracking-[0.18em] uppercase text-[#7cc596]">
                     Our Vision
                 </p>
 
 
                 <h3 class="relative mt-2 text-xl sm:text-2xl font-semibold text-white">
-                    Shaping A Better Tomorrow
-                    {{about_obj.vision_title}} 
+                    {{about_obj.vision_title|default:"Shaping A Better Tomorrow"}}
                 </h3>
 
 
-                <p class="relative mt-4 text-sm leading-6 text-white/55 max-w-xl">
-                    {{about_obj.vision_content|safe}} 
-                </p>
+                <div class="relative mt-4 text-sm leading-6 text-white/60 max-w-xl">
+                    {{about_obj.vision_content|safe}}
+                </div>
 
 
                 <!-- Bottom Line -->
@@ -343,9 +335,9 @@
 
                     <div class="flex items-center gap-2">
 
-                        <span class="w-5 h-px bg-[#c5a47b]"></span>
+                        <span class="w-5 h-px bg-[#7cc596]"></span>
 
-                        <span class="text-[10px] text-white/35">
+                        <span class="text-[10px] text-white/40">
                             Innovation · Excellence · Future
                         </span>
 
