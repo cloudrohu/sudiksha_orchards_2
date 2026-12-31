@@ -1,35 +1,35 @@
 {% extends "home/base.html" %}
 {% block content %}
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Cinzel:wght@600;700&display=swap');
-.loc{--g:#2f7d4f;--d:#1f5c39;--t:#14321f;--m:#5f6f66;--b:#cfe6d6;--s:#f3f9f5;font-family:'Plus Jakarta Sans',sans-serif;background:#fff;color:var(--t);padding-bottom:100px;overflow-x:hidden}
-.loc *{box-sizing:border-box}
-.loc h1,.loc h2,.serif{font-family:'Cinzel',serif}
-.hud{position:fixed;top:24px;right:24px;z-index:100;background:#fff;border:1px solid var(--b);border-radius:99px;padding:8px 14px;box-shadow:0 10px 30px rgba(47,125,79,.18)}
-.hud button{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;text-transform:uppercase;color:var(--d)}
-.bars{display:flex;align-items:center;gap:2px;height:14px}
-.bars i{width:2px;background:var(--g);animation:wave 1.2s infinite ease-in-out}
-.bars i:nth-child(2){animation-delay:.2s}.bars i:nth-child(3){animation-delay:.4s}
-.muted i{animation:none;height:2px}
-@keyframes wave{0%,100%{height:3px}50%{height:14px}}
-.hero{text-align:center;padding:120px 20px 70px;background:var(--s);border-bottom:1px solid var(--b)}
-.badge{display:inline-block;padding:8px 22px;border:1px solid var(--b);border-radius:99px;background:#fff;color:var(--d);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
-.hero h1{font-size:clamp(2rem,5.2vw,4rem);line-height:1.2;margin:22px 0 18px}
-.hero h1 span{color:var(--g)}
-.hero p{max-width:660px;margin:auto;color:var(--m);line-height:1.75}
-.loc main{max-width:1280px;margin:auto;padding:0 20px}
-.head{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end;margin:80px 0 30px}
-.head h2{font-size:clamp(1.6rem,3vw,2.1rem)}.head p{color:var(--m)}
-.pills{display:flex;background:var(--s);border:1px solid var(--b);border-radius:99px;padding:4px}
-.light-shift-btn{padding:7px 16px;font-size:12px;font-weight:700;color:var(--m);border-radius:99px}
-.light-shift-btn.active{background:var(--g);color:#fff}
-.tilt{perspective:1200px}
-.card{position:relative;border:1px solid var(--b);border-radius:26px;overflow:hidden;box-shadow:0 25px 60px -20px rgba(47,125,79,.3);transition:transform .15s}
-.view{height:540px}.view iframe{width:100%;height:100%;border:0}
-.ambient-sunset iframe{filter:contrast(1.15) brightness(.9) sepia(.35) hue-rotate(-15deg)}
-.ambient-night iframe{filter:invert(.9) hue-rotate(180deg) contrast(1.2) brightness(.85)}
-.drag{position:absolute;top:20px;left:20px;z-index:10;pointer-events:none;background:#fff;border:1px solid var(--b);border-radius:99px;padding:8px 18px;font-size:13px;font-weight:700;color:var(--d)}
-@media(max-width:992px){.view{height:380px}.hud{top:auto;bottom:20px;right:50%;transform:translateX(50%)}}
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Cinzel:wght@600;700&display=swap');
+  .loc{--g:#2f7d4f;--d:#1f5c39;--t:#14321f;--m:#5f6f66;--b:#cfe6d6;--s:#f3f9f5;font-family:'Plus Jakarta Sans',sans-serif;background:#fff;color:var(--t);padding-bottom:100px;overflow-x:hidden}
+  .loc *{box-sizing:border-box}
+  .loc h1,.loc h2,.serif{font-family:'Cinzel',serif}
+  .hud{position:fixed;top:24px;right:24px;z-index:100;background:#fff;border:1px solid var(--b);border-radius:99px;padding:8px 14px;box-shadow:0 10px 30px rgba(47,125,79,.18)}
+  .hud button{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;text-transform:uppercase;color:var(--d)}
+  .bars{display:flex;align-items:center;gap:2px;height:14px}
+  .bars i{width:2px;background:var(--g);animation:wave 1.2s infinite ease-in-out}
+  .bars i:nth-child(2){animation-delay:.2s}.bars i:nth-child(3){animation-delay:.4s}
+  .muted i{animation:none;height:2px}
+  @keyframes wave{0%,100%{height:3px}50%{height:14px}}
+  .hero{text-align:center;padding:120px 20px 70px;background:var(--s);border-bottom:1px solid var(--b)}
+  .badge{display:inline-block;padding:8px 22px;border:1px solid var(--b);border-radius:99px;background:#fff;color:var(--d);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+  .hero h1{font-size:clamp(2rem,5.2vw,4rem);line-height:1.2;margin:22px 0 18px}
+  .hero h1 span{color:var(--g)}
+  .hero p{max-width:660px;margin:auto;color:var(--m);line-height:1.75}
+  .loc main{max-width:1280px;margin:auto;padding:0 20px}
+  .head{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end;margin:80px 0 30px}
+  .head h2{font-size:clamp(1.6rem,3vw,2.1rem)}.head p{color:var(--m)}
+  .pills{display:flex;background:var(--s);border:1px solid var(--b);border-radius:99px;padding:4px}
+  .light-shift-btn{padding:7px 16px;font-size:12px;font-weight:700;color:var(--m);border-radius:99px}
+  .light-shift-btn.active{background:var(--g);color:#fff}
+  .tilt{perspective:1200px}
+  .card{position:relative;border:1px solid var(--b);border-radius:26px;overflow:hidden;box-shadow:0 25px 60px -20px rgba(47,125,79,.3);transition:transform .15s}
+  .view{height:540px}.view iframe{width:100%;height:100%;border:0}
+  .ambient-sunset iframe{filter:contrast(1.15) brightness(.9) sepia(.35) hue-rotate(-15deg)}
+  .ambient-night iframe{filter:invert(.9) hue-rotate(180deg) contrast(1.2) brightness(.85)}
+  .drag{position:absolute;top:20px;left:20px;z-index:10;pointer-events:none;background:#fff;border:1px solid var(--b);border-radius:99px;padding:8px 18px;font-size:13px;font-weight:700;color:var(--d)}
+  @media(max-width:992px){.view{height:380px}.hud{top:auto;bottom:20px;right:50%;transform:translateX(50%)}}
 </style>
 
 <div class="loc">
@@ -68,44 +68,44 @@
 </div>
 
 <script>
-const $ = id => document.getElementById(id);
+  const $ = id => document.getElementById(id);
 
-/* Sound */
-let audio, soundOn = false;
-$('soundToggleBtn').onclick = () => {
-  if (!audio) {
-    audio = new (window.AudioContext || window.webkitAudioContext)();
-    const gain = audio.createGain();
-    gain.gain.value = 0.04;
-    gain.connect(audio.destination);
-    [['sine', 108], ['triangle', 216]].forEach(([type, freq]) => {
-      const o = audio.createOscillator();
-      o.type = type;
-      o.frequency.value = freq;
-      o.connect(gain);
-      o.start();
-    });
-  }
-  soundOn = !soundOn;
-  soundOn ? audio.resume() : audio.suspend();
-  $('soundBars').classList.toggle('muted', !soundOn);
-  $('soundLabel').textContent = 'Audio: ' + (soundOn ? 'On' : 'Off');
-};
-
-/* Tilt */
-document.querySelectorAll('.tilt').forEach(box => {
-  const card = box.firstElementChild;
-  box.onmousemove = e => {
-    const b = card.getBoundingClientRect();
-    const x = (e.clientX - b.left) / b.width - 0.5, y = (e.clientY - b.top) / b.height - 0.5;
-    card.style.transform = `rotateX(${-y * 9}deg) rotateY(${x * 9}deg)`;
+  /* Sound */
+  let audio, soundOn = false;
+  $('soundToggleBtn').onclick = () => {
+    if (!audio) {
+      audio = new (window.AudioContext || window.webkitAudioContext)();
+      const gain = audio.createGain();
+      gain.gain.value = 0.04;
+      gain.connect(audio.destination);
+      [['sine', 108], ['triangle', 216]].forEach(([type, freq]) => {
+        const o = audio.createOscillator();
+        o.type = type;
+        o.frequency.value = freq;
+        o.connect(gain);
+        o.start();
+      });
+    }
+    soundOn = !soundOn;
+    soundOn ? audio.resume() : audio.suspend();
+    $('soundBars').classList.toggle('muted', !soundOn);
+    $('soundLabel').textContent = 'Audio: ' + (soundOn ? 'On' : 'Off');
   };
-  box.onmouseleave = () => card.style.transform = '';
-});
 
-function setAtmosphere(preset, btn) {
-  document.querySelectorAll('.light-shift-btn').forEach(b => b.classList.toggle('active', b === btn));
-  $('aerial').className = 'card ambient-' + preset;
-}
+  /* Tilt */
+  document.querySelectorAll('.tilt').forEach(box => {
+    const card = box.firstElementChild;
+    box.onmousemove = e => {
+      const b = card.getBoundingClientRect();
+      const x = (e.clientX - b.left) / b.width - 0.5, y = (e.clientY - b.top) / b.height - 0.5;
+      card.style.transform = `rotateX(${-y * 9}deg) rotateY(${x * 9}deg)`;
+    };
+    box.onmouseleave = () => card.style.transform = '';
+  });
+
+  function setAtmosphere(preset, btn) {
+    document.querySelectorAll('.light-shift-btn').forEach(b => b.classList.toggle('active', b === btn));
+    $('aerial').className = 'card ambient-' + preset;
+  }
 </script>
 {% endblock content %}
