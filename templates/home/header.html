@@ -63,7 +63,7 @@
         bottom: -8px;
         width: 0;
         height: 1px;
-        background: #a8874b;
+        background: #2F7D4F;
         transition: width .3s ease;
     }
 
@@ -90,23 +90,23 @@
             <!-- Desktop Navigation -->
             <nav class="hidden xl:flex items-center justify-center gap-8 2xl:gap-10 flex-1">
 
-                <a href="/" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-[#a8874b] transition-colors">
+                <a href="/" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-teal-800 transition-colors">
                     Home
                 </a>
 
-                <a href="{% url "about" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-[#a8874b] transition-colors">
+                <a href="{% url "about" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-teal-800 transition-colors">
                     About
                 </a>
 
-                <a href="{% url "faqs" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-[#a8874b] transition-colors">
+                <a href="{% url "faqs" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-teal-800 transition-colors">
                     FAQs
                 </a>
 
                 <!-- Dynamic Projects Dropdown (Desktop) -->
                 <div class="relative group py-6">
-                    <button type="button" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 flex items-center gap-1.5 hover:text-[#a8874b] transition-colors">
+                    <button type="button" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 flex items-center gap-1.5 hover:text-teal-800 transition-colors">
                         <span>Project Details</span>
-                        <i class="fa-solid fa-chevron-down text-[10px] text-neutral-400 group-hover:text-[#a8874b] group-hover:rotate-180 transition-transform duration-300"></i>
+                        <i class="fa-solid fa-chevron-down text-[10px] text-neutral-400 group-hover:text-teal-800 group-hover:rotate-180 transition-transform duration-300"></i>
                     </button>
 
                     <!-- Dropdown Menu -->
@@ -115,7 +115,7 @@
                         {% for proj in all_projects %}
                             <a href="{% if proj.get_absolute_url %}{{ proj.get_absolute_url }}{% else %}#{% endif %}" class="flex items-center justify-between px-5 py-3 hover:bg-neutral-50 transition-colors group/item {% if not forloop.last %}border-b border-black/[0.04]{% endif %}">
                                 
-                                <span class="text-[13px] font-medium text-neutral-800 group-hover/item:text-[#a8874b] transition-colors">
+                                <span class="text-[13px] font-medium text-neutral-800 group-hover/item:text-teal-800 transition-colors">
                                     {{ proj.project_name }}
                                 </span>
 
@@ -145,19 +145,19 @@
                 </div>
 
 
-                <a href="{% url "amenities" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-[#a8874b] transition-colors">
+                <a href="{% url "amenities" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-teal-800 transition-colors">
                     Amenities
                 </a>
 
-                <a href="{% url "location" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-[#a8874b] transition-colors">
+                <a href="{% url "location" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-teal-800 transition-colors">
                     Location
                 </a>
 
-                <a href="{% url "gallery" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-[#a8874b] transition-colors">
+                <a href="{% url "gallery" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-teal-800 transition-colors">
                     Gallery
                 </a>
 
-                <a href="{% url "contact" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-[#a8874b] transition-colors">
+                <a href="{% url "contact" %}" class="nav-link text-[13px] font-medium tracking-wide text-neutral-800 hover:text-teal-800 transition-colors">
                     Contact
                 </a>
 
@@ -166,12 +166,12 @@
             <!-- Call & Enquiry CTA Buttons -->
             <div class="hidden md:flex items-center gap-3 shrink-0">
 
-                <a href="tel:+91{{settings_obj.phone}}" class="hidden lg:flex items-center gap-2 px-5 py-3 text-[12px] font-medium tracking-wider uppercase text-neutral-800 border border-black/10 hover:border-[#a8874b] hover:text-[#9b793f] transition-all duration-300">
+                <a href="tel:+91{{settings_obj.phone}}" class="hidden lg:flex items-center gap-2 px-5 py-3 text-[12px] font-medium tracking-wider uppercase text-neutral-800 border border-black/10 hover:border-teal-800 hover:text-[#9b793f] transition-all duration-300">
                     <i class="fa-solid fa-phone text-[10px]"></i>
                     <span>Call Us</span>
                 </a>
 
-                <a href="{% url "contact" %}" class="px-5 lg:px-6 py-3 bg-neutral-900 text-white text-[11px] font-medium tracking-[0.15em] uppercase hover:bg-[#a8874b] transition-all duration-300">
+                <a href="{% url "contact" %}" class="px-5 lg:px-6 py-3 bg-neutral-900 text-white text-[11px] font-medium tracking-[0.15em] uppercase hover:bg-teal-800 transition-all duration-300">
                     Enquire Now
                 </a>
 
@@ -203,14 +203,14 @@
                     <button type="button" onclick="document.getElementById('mobileProjectsSubmenu').classList.toggle('hidden'); document.getElementById('mobileProjectIcon').classList.toggle('rotate-180');" class="w-full mobile-link flex items-center justify-between py-3.5 text-sm font-medium">
                         <span class="flex items-center gap-2">
                             Projects 
-                            <i id="mobileProjectIcon" class="fa-solid fa-chevron-down text-[10px] text-[#a8874b] transition-transform duration-300"></i>
+                            <i id="mobileProjectIcon" class="fa-solid fa-chevron-down text-[10px] text-teal-800 transition-transform duration-300"></i>
                         </span>
                     </button>
 
                     <!-- Dynamic Submenu -->
                     <div id="mobileProjectsSubmenu" class="pl-4 pb-3 flex flex-col gap-2.5 hidden">
                         {% for proj in all_projects %}
-                            <a href="{% if proj.get_absolute_url %}{{ proj.get_absolute_url }}{% else %}#{% endif %}" class="flex items-center justify-between py-2 pr-2 text-xs font-medium text-neutral-700 hover:text-[#a8874b]">
+                            <a href="{% if proj.get_absolute_url %}{{ proj.get_absolute_url }}{% else %}#{% endif %}" class="flex items-center justify-between py-2 pr-2 text-xs font-medium text-neutral-700 hover:text-teal-800">
                                 <span>{{ proj.project_name }}</span>
                                 {% if proj.construction_status|lower == 'completed' %}
                                     <span class="text-[9px] font-semibold px-2 py-0.5 rounded bg-emerald-50 text-emerald-600 border border-emerald-200 uppercase">Completed</span>
