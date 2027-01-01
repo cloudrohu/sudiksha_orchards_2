@@ -234,7 +234,7 @@
                             <div class="flex items-center gap-3">
 
                                 <a href="{% url "contact" %}"
-                                class="px-6 py-3 bg-[#2f7d4f] text-white text-xs font-medium hover:bg-neutral-900 transition-all duration-300">
+                                class="px-6 py-3 bg-[#2f7d4f] text-white text-xs font-medium hover:bg-teal-900 transition-all duration-300">
                                     Book Visit
                                 </a>
 
@@ -311,7 +311,7 @@
                 </p>
                 <div class="mt-10 flex flex-wrap items-center gap-5">
 
-                    <a href="{% url "about" %}" class="inline-flex items-center gap-4 bg-neutral-900 text-white px-7 py-4 text-[11px] font-medium tracking-[0.16em] uppercase hover:bg-[#2f7d4f] transition-all duration-300">
+                    <a href="{% url "about" %}" class="inline-flex items-center gap-4 bg-teal-900 text-white px-7 py-4 text-[11px] font-medium tracking-[0.16em] uppercase hover:bg-[#2f7d4f] transition-all duration-300">
 
                         Discover More
 
@@ -364,7 +364,7 @@
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-black/10 border border-black/10">
 
             {% for rs in why_choose %}
-            <div class="group bg-white p-7 sm:p-9 lg:p-10 hover:bg-neutral-900 transition-all duration-500">
+            <div class="group bg-white p-7 sm:p-9 lg:p-10 hover:bg-teal-900 transition-all duration-500">
 
                 <div class="flex items-start justify-between">
 
@@ -494,7 +494,7 @@
 
                 </div>
 
-                <a href="{% url "contact" %}" class="mt-6 inline-flex items-center gap-3 bg-neutral-900 text-white px-6 py-3.5 text-[10px] font-medium tracking-[0.16em] uppercase hover:bg-[#2f7d4f] transition-all duration-300">
+                <a href="{% url "contact" %}" class="mt-6 inline-flex items-center gap-3 bg-teal-900 text-white px-6 py-3.5 text-[10px] font-medium tracking-[0.16em] uppercase hover:bg-[#2f7d4f] transition-all duration-300">
 
                     Book A Private Visit
 
@@ -660,7 +660,7 @@
             <!-- "See More" Button (Sirf tabhi aayega agar 7 se zyada photos hain) -->
            {% if project_obj.gallery.all.count > 7 %}
             <div class="mt-10 flex justify-center">
-                <a href="{% url 'gallery' %}" class="inline-flex items-center gap-2 rounded-full border border-neutral-900/10 bg-white px-7 py-3 text-xs font-semibold uppercase tracking-wider text-neutral-900 shadow-sm transition hover:bg-neutral-900 hover:text-white">
+                <a href="{% url 'gallery' %}" class="inline-flex items-center gap-2 rounded-full border border-neutral-900/10 bg-white px-7 py-3 text-xs font-semibold uppercase tracking-wider text-neutral-900 shadow-sm transition hover:bg-teal-900 hover:text-white">
                     <span>View Full Gallery ({{ project_obj.gallery.all.count }})</span>
                     <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/>
@@ -1171,7 +1171,7 @@
         <div class="relative overflow-hidden rounded-[28px] sm:rounded-[34px] bg-white border border-neutral-200 shadow-[0_20px_60px_rgba(0,0,0,0.08)]">
 
             <!-- Preview -->
-            <div class="relative min-h-[430px] sm:min-h-[520px] lg:min-h-[650px] overflow-hidden bg-neutral-900">
+            <div class="relative min-h-[430px] sm:min-h-[520px] lg:min-h-[650px] overflow-hidden bg-teal-900">
 
                 <!-- Background Image -->
                 <img src="{{settings_obj.Virtual_bg.url}}" alt="Virtual Tour" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000" id="tourPreviewImage">
