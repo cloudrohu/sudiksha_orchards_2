@@ -1,126 +1,126 @@
-
-<footer class="bg-[#e8f3e9] border-t border-[#c4dfc7]">
-
+<footer class="bg-[#eef6ee] border-t border-[#cfe3d1] text-[#4f6a57]">
     <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 lg:gap-12 py-12 lg:py-14">
+        <!-- Enquiry band -->
+        <div class="mt-10 lg:mt-14 rounded-2xl bg-[#1f4a31] px-6 py-7 lg:px-10 lg:py-9 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+            <div>
+                <h2 class="text-xl lg:text-2xl font-bold text-white">Planning a site visit?</h2>
+                <p class="mt-1.5 text-sm text-[#c9e3d0]">Talk to us about plots, prices and availability.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3">
+                {% if settings_obj.phone %}
+                <a href="tel:+91{{ settings_obj.phone }}" class="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-[#1f4a31] hover:bg-[#dff0e2] transition">
+                    <i class="fa-solid fa-phone"></i> Call +91 {{ settings_obj.phone }}
+                </a>
+                {% endif %}
+                <a href="{% url 'contact' %}" class="inline-flex items-center justify-center rounded-lg border border-white/40 px-5 py-3 text-sm font-semibold text-white hover:bg-white/10 transition">
+                    Send an enquiry
+                </a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-12 gap-x-6 gap-y-10 py-12 lg:py-14">
 
             <!-- Brand -->
-            <div>
-                <a href="#" class="inline-flex items-center gap-2">
-                   
-                    <span class="text-xl font-bold tracking-tight text-[#203b2a]">
-                        {{settings_obj.site_name}}
-                    </span>
+            <div class="col-span-2 lg:col-span-4">
+                <a href="/" class="inline-block">
+                    {% if settings_obj.logo %}
+                        <img src="{{ settings_obj.logo.url }}" alt="{{ settings_obj.site_name }}" class="h-16 w-auto max-w-[220px] object-contain">
+                    {% else %}
+                        <span class="text-2xl font-bold text-[#1f4a31]">{{ settings_obj.site_name }}</span>
+                    {% endif %}
                 </a>
 
-
-                <div class="flex items-center gap-2.5 mt-5">
-                    <a href="{{settings_obj.facebook}}" aria-label="Facebook" class="w-8 h-8 flex items-center justify-center rounded-lg bg-white border border-[#d5e6d7] text-[#398253] hover:bg-[#2f7d4f] hover:text-white transition">
-                        <i class="fa-brands fa-facebook-f text-xs"></i>
+                <div class="flex items-center gap-3 mt-6">
+                    {% if settings_obj.facebook %}
+                    <a href="{{ settings_obj.facebook }}" target="_blank" rel="noopener" aria-label="Facebook" class="w-10 h-10 flex items-center justify-center rounded-full bg-white border border-[#cfe3d1] text-[#2f7d4f] hover:bg-[#2f7d4f] hover:text-white transition">
+                        <i class="fa-brands fa-facebook-f"></i>
                     </a>
-                    <a href="{{settings_obj.instagram}}" aria-label="Instagram" class="w-8 h-8 flex items-center justify-center rounded-lg bg-white border border-[#d5e6d7] text-[#398253] hover:bg-[#2f7d4f] hover:text-white transition">
-                        <i class="fa-brands fa-instagram text-xs"></i>
+                    {% endif %}
+                    {% if settings_obj.instagram %}
+                    <a href="{{ settings_obj.instagram }}" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 flex items-center justify-center rounded-full bg-white border border-[#cfe3d1] text-[#2f7d4f] hover:bg-[#2f7d4f] hover:text-white transition">
+                        <i class="fa-brands fa-instagram"></i>
                     </a>
-                    <a href="{{settings_obj.twitter}}" aria-label="LinkedIn" class="w-8 h-8 flex items-center justify-center rounded-lg bg-white border border-[#d5e6d7] text-[#398253] hover:bg-[#2f7d4f] hover:text-white transition">
-                        <i class="fa-brands fa-x-twitter text-xs"></i>
+                    {% endif %}
+                    {% if settings_obj.twitter %}
+                    <a href="{{ settings_obj.twitter }}" target="_blank" rel="noopener" aria-label="X" class="w-10 h-10 flex items-center justify-center rounded-full bg-white border border-[#cfe3d1] text-[#2f7d4f] hover:bg-[#2f7d4f] hover:text-white transition">
+                        <i class="fa-brands fa-x-twitter"></i>
                     </a>
-                    <a href="{{settings_obj.youtube}}" aria-label="YouTube" class="w-8 h-8 flex items-center justify-center rounded-lg bg-white border border-[#d5e6d7] text-[#398253] hover:bg-[#2f7d4f] hover:text-white transition">
-                        <i class="fa-brands fa-youtube text-xs"></i>
+                    {% endif %}
+                    {% if settings_obj.youtube %}
+                    <a href="{{ settings_obj.youtube }}" target="_blank" rel="noopener" aria-label="YouTube" class="w-10 h-10 flex items-center justify-center rounded-full bg-white border border-[#cfe3d1] text-[#2f7d4f] hover:bg-[#2f7d4f] hover:text-white transition">
+                        <i class="fa-brands fa-youtube"></i>
                     </a>
+                    {% endif %}
                 </div>
             </div>
 
             <!-- Quick Links -->
-            <div>
-                <h3 class="text-sm font-semibold text-[#203b2a]">
-                    Quick Links
-                </h3>
-
-                <ul class="mt-5 space-y-3">
-                    <li><a href="/" class="text-xs text-[#637b69] hover:text-[#2f7d4f] transition">Home</a></li>
-                    <li><a href="{% url "about" %}" class="text-xs text-[#637b69] hover:text-[#2f7d4f] transition">About Us</a></li>
-                    <li><a href="{% url "gallery" %}" class="text-xs text-[#637b69] hover:text-[#2f7d4f] transition">Gallery</a></li>
-                    <li><a href="{% url "contact" %}" class="text-xs text-[#637b69] hover:text-[#2f7d4f] transition">Contact Us</a></li>
-                    <li><a href="{% url "faqs" %}" class="text-xs text-[#637b69] hover:text-[#2f7d4f] transition">FAQs</a></li>
+            <nav class="lg:col-span-2" aria-label="Quick links">
+                <h3 class="text-base font-semibold text-[#1f4a31]">Quick links</h3>
+                <ul class="mt-4 space-y-3 text-sm">
+                    <li><a href="/" class="hover:text-[#1f4a31] hover:underline underline-offset-4">Home</a></li>
+                    <li><a href="{% url 'about' %}" class="hover:text-[#1f4a31] hover:underline underline-offset-4">About us</a></li>
+                    <li><a href="{% url 'gallery' %}" class="hover:text-[#1f4a31] hover:underline underline-offset-4">Gallery</a></li>
+                    <li><a href="{% url 'contact' %}" class="hover:text-[#1f4a31] hover:underline underline-offset-4">Contact us</a></li>
+                    <li><a href="{% url 'faqs' %}" class="hover:text-[#1f4a31] hover:underline underline-offset-4">FAQs</a></li>
                 </ul>
-            </div>
+            </nav>
 
-            <!-- Property Types -->
-            <div>
-                <h3 class="text-sm font-semibold text-[#203b2a]">
-                    Explore Properties
-                </h3>
-
-                <ul class="mt-5 space-y-3">
+            <!-- Projects -->
+            <div class="lg:col-span-3">
+                <h3 class="text-base font-semibold text-[#1f4a31]">Our projects</h3>
+                <ul class="mt-4 space-y-3 text-sm">
+                    {% for proj in all_projects %}
                     <li>
-                        {% for proj in all_projects %}
-                          <a href="{% if proj.get_absolute_url %}{{ proj.get_absolute_url }}{% else %}#{% endif %}" class="text-xs text-[#637b69] hover:text-[#2f7d4f] transition">{{ proj.project_name }}</a>
-                                {% if proj.construction_status|lower == 'completed' %}
-                                    <span class="text-[9px] font-semibold px-2 py-0.5 rounded bg-emerald-50 text-emerald-600 border border-emerald-200 uppercase">Completed</span>
-                                {% else %}
-                                    <span class="text-[9px] font-semibold px-2 py-0.5 rounded bg-amber-50 text-amber-600 border border-amber-200 uppercase">Ongoing</span>
-                                {% endif %}
-                            </a>
-                        {% empty %}
-                            <span class="text-xs text-neutral-400">No Projects</span>
-                        {% endfor %}
+                        <a href="{{ proj.get_absolute_url|default:'#' }}" class="hover:text-[#1f4a31] hover:underline underline-offset-4">{{ proj.project_name }}</a>
+                        <span class="flex items-center gap-1.5 mt-0.5 text-xs">
+                            {% if proj.construction_status|lower == 'completed' %}
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Completed
+                            {% else %}
+                                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span> Ongoing
+                            {% endif %}
+                        </span>
                     </li>
+                    {% empty %}
+                    <li>New projects coming soon.</li>
+                    {% endfor %}
                 </ul>
             </div>
 
             <!-- Contact -->
-            <div>
-                <h3 class="text-sm font-semibold text-[#203b2a]">
-                    Get In Touch
-                </h3>
-
-                <ul class="mt-5 space-y-4">
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-phone text-[#398253] text-sm"></i>
-                        <a href="tel:+91{{settings_obj.phone}}" class="text-xs text-[#637b69] hover:text-[#2f7d4f]">
-                            +91 {{settings_obj.phone}}
-                        </a>
+            <div class="col-span-2 lg:col-span-3">
+                <h3 class="text-base font-semibold text-[#1f4a31]">Get in touch</h3>
+                <ul class="mt-4 space-y-4 text-sm">
+                    {% if settings_obj.phone %}
+                    <li class="flex gap-3">
+                        <i class="fa-solid fa-phone mt-1 w-4 text-[#2f7d4f]"></i>
+                        <a href="tel:+91{{ settings_obj.phone }}" class="hover:text-[#1f4a31]">+91 {{ settings_obj.phone }}</a>
                     </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-envelope text-[#398253] text-sm"></i>
-                        <a href="mailto:{{settings_obj.email}}" class="text-xs text-[#637b69] hover:text-[#2f7d4f]">
-                            {{settings_obj.email}}
-                        </a>
+                    {% endif %}
+                    {% if settings_obj.email %}
+                    <li class="flex gap-3">
+                        <i class="fa-solid fa-envelope mt-1 w-4 text-[#2f7d4f]"></i>
+                        <a href="mailto:{{ settings_obj.email }}" class="min-w-0 break-all hover:text-[#1f4a31]">{{ settings_obj.email }}</a>
                     </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-regular fa-clock text-[#398253] text-sm"></i>
-                        <span class="text-xs text-[#637b69]">
-                            {{settings_obj.working_days}}: {{settings_obj.working_hours}}
-                        </span>
+                    {% endif %}
+                    {% if settings_obj.working_hours %}
+                    <li class="flex gap-3">
+                        <i class="fa-regular fa-clock mt-1 w-4 text-[#2f7d4f]"></i>
+                        <span>{{ settings_obj.working_days }}<br>{{ settings_obj.working_hours }}</span>
                     </li>
-
+                    {% endif %}
                 </ul>
             </div>
-
         </div>
 
-        <!-- Bottom Bar -->
-        <div class="border-t border-[#cfe1d1] py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
-
-            <p class="text-[10px] sm:text-xs text-[#718b77] text-center">
-                © {{settings_obj.copy_right}}. All Rights Reserved.
-            </p>
-
-            <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-5">
-                <a href="{% url "privacy_policy" %}" class="text-[10px] sm:text-xs text-[#718b77] hover:text-[#2f7d4f] transition">
-                    Privacy Policy
-                </a>
-                <a href="{% url "disclaimer" %}" class="text-[10px] sm:text-xs text-[#718b77] hover:text-[#2f7d4f] transition">
-                    Disclaimer
-                </a>
+        <!-- Bottom bar -->
+        <div class="border-t border-[#cfe3d1] py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
+            <p class="text-center">© {{ settings_obj.copy_right }}. All rights reserved.</p>
+            <div class="flex gap-5">
+                <a href="{% url 'privacy_policy' %}" class="hover:text-[#1f4a31]">Privacy Policy</a>
+                <a href="{% url 'disclaimer' %}" class="hover:text-[#1f4a31]">Disclaimer</a>
             </div>
-
         </div>
-
     </div>
-
 </footer>
